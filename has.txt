@@ -1,4 +1,57 @@
-hasini is good girl
+"During natural disasters like floods, cyclones, and earthquakes, affected communities urgently require essential resources such as food, drinking water, medicines, and shelter.
 
+However, one of the biggest challenges is not always the availability of resources, but the lack of proper coordination.
 
-teja is my bestfriend
+For example:
+- One affected area may receive excess food supplies.
+- Another area may not receive drinking water.
+- NGOs and volunteers may not have proper information about actual requirements.
+- Multiple organizations may unknowingly provide the same resources to the same location.
+These problems lead to communication gaps, resource duplication, delays, and inefficient distribution.
+
+Our main objective is to bridge this coordination gap through a centralized digital platform."
+3. Proposed Solution – Speaker 2 (1 minute)
+Say this:
+
+"To address these challenges, we proposed LYRA – Local Yield and Relief Allocation.
+
+LYRA acts as a common platform connecting five major stakeholders:
+1. Communities
+2. Coordinators
+3. Partner NGOs
+4. Volunteers
+5. Administrators
+Through this platform, communities can report their emergency needs, organizations can contribute available resources, coordinators can manage allocation, and volunteers can support delivery.
+
+Our main focus is to ensure that the right resources reach the right people at the right time."
+4. Technologies & Architecture – Speaker 2 (1 minute)
+Say this:
+
+"Coming to the technical implementation, LYRA follows a web-based application approach.
+
+Our technology stack includes:
+- React.js for frontend development.
+- HTML, CSS, and JavaScript for interface development.
+- Node.js and Express.js for backend services.
+- MongoDB for database management.
+- Git and GitHub for version control.
+The frontend provides an interactive interface, while the backend is responsible for application logic and API communication, and the database manages the platform's information."
+
+Important: Your report has an earlier reference to Spring Boot and MySQL. Make sure you use only the actual technologies your team has used. Don't mention both stacks as if both were implemented.
+5. Features & Workflow – Speaker 3 (1.5 minutes)
+Say this:
+
+"Now let us look at the major modules of our platform.
+
+Our dashboard provides an overview of relief activities, resource availability, and emergency requirements.
+
+The major modules include:
+- User Management – manages different users and their roles.
+- Partner Organizations – maintains NGO and organization information.
+- Aid Needs – manages emergency requirements reported by communities.
+- Resource Offers – displays resources available for contribution.
+- Resource Allocation – helps coordinate available resources with identified needs.
+- Service Areas – identifies locations requiring assistance.
+- Notifications – provides important updates.
+- Audit Events – maintains activity records for transparency.
+The entire workflow focuses on connecting reported needs with available resources through coordinated actions
